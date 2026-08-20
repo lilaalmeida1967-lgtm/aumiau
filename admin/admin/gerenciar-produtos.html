@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gerenciar Produtos - Pet Love</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5faff;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#0288D1;
+    margin-bottom:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:#0288D1;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0277BD;
+}
+
+table{
+    width:100%;
+    margin-top:25px;
+    border-collapse:collapse;
+}
+
+th{
+    background:#0288D1;
+    color:white;
+    padding:12px;
+}
+
+td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+.excluir{
+    background:red;
+}
+
+.voltar{
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    background:#0288D1;
+    color:white;
+    padding:10px 20px;
+    border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🦴 Gerenciar Produtos</h1>
+
+    <input type="text" id="produto" placeholder="Nome do Produto">
+
+    <input type="text" id="preco" placeholder="Preço">
+
+    <button onclick="adicionarProduto()">
+        Adicionar Produto
+    </button>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Produto</th>
+                <th>Preço</th>
+                <th>Ação</th>
+            </tr>
+        </thead>
+
+        <tbody id="listaProdutos">
+        </tbody>
+
+    </table>
+
+    <a href="painel.html" class="voltar">
+        ⬅ Voltar ao Painel
+    </a>
+
+</div>
+
+<script>
+
+function adicionarProduto(){
+
+    let produto =
+    document.getElementById("produto").value;
+
+    let preco =
+    document.getElementById("preco").value;
+
+    if(produto == "" || preco == ""){
+        alert("Preencha todos os campos!");
+        return;
+    }
+
+    let tabela =
+    document.getElementById("listaProdutos");
+
+    let linha =
+    tabela.insertRow();
+
+    linha.innerHTML =
+    `
+    <td>${produto}</td>
+    <td>R$ ${preco}</td>
+    <td>
+        <button class="excluir"
+        onclick="remover(this)">
+        Excluir
+        </button>
+    </td>
+    `;
+
+    document.getElementById("produto").value="";
+    document.getElementById("preco").value="";
+}
+
+function remover(botao){
+    botao.parentElement.parentElement.remove();
+}
+
+</script>
+
+</body>
+</html>

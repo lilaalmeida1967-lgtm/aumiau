@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gerenciar Agendamentos - Pet Love</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5faff;
+    padding:20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+h1{
+    text-align:center;
+    color:#0288D1;
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#0288D1;
+    color:white;
+    padding:12px;
+}
+
+td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+button{
+    border:none;
+    padding:8px 15px;
+    border-radius:5px;
+    cursor:pointer;
+    color:white;
+}
+
+.confirmar{
+    background:green;
+}
+
+.excluir{
+    background:red;
+}
+
+.voltar{
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    background:#0288D1;
+    color:white;
+    padding:10px 20px;
+    border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📅 Gerenciar Agendamentos</h1>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Tutor</th>
+                <th>Pet</th>
+                <th>Serviço</th>
+                <th>Data</th>
+                <th>Horário</th>
+                <th>Status</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+
+        <tbody id="lista">
+
+            <tr>
+                <td>Maria Silva</td>
+                <td>Rex</td>
+                <td>Banho</td>
+                <td>20/06/2026</td>
+                <td>09:00</td>
+                <td class="status">Pendente</td>
+                <td>
+                    <button class="confirmar"
+                    onclick="confirmar(this)">
+                    Confirmar
+                    </button>
+
+                    <button class="excluir"
+                    onclick="remover(this)">
+                    Excluir
+                    </button>
+                </td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+    <a href="painel.html" class="voltar">
+        ⬅ Voltar ao Painel
+    </a>
+
+</div>
+
+<script>
+
+function confirmar(botao){
+
+    let linha =
+    botao.parentElement.parentElement;
+
+    linha.querySelector(".status").innerHTML =
+    "Confirmado";
+}
+
+function remover(botao){
+
+    botao.parentElement.parentElement.remove();
+}
+
+</script>
+
+</body>
+</html>

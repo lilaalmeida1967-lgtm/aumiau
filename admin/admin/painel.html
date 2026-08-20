@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel Administrativo - Pet Love</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5faff;
+}
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:250px;
+    height:100%;
+    background:#0288D1;
+}
+
+.logo{
+    text-align:center;
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+    padding:25px;
+    border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#0277BD;
+}
+
+.main{
+    margin-left:250px;
+    padding:30px;
+}
+
+.topo{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom:30px;
+}
+
+.topo h1{
+    color:#0288D1;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#0288D1;
+    margin-bottom:10px;
+}
+
+.numero{
+    font-size:35px;
+    font-weight:bold;
+    color:#0277BD;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#0288D1;
+    color:white;
+    padding:10px 20px;
+    border-radius:25px;
+}
+
+.btn:hover{
+    background:#0277BD;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        🐾 Pet Love
+    </div>
+
+    <a href="painel.html">🏠 Dashboard</a>
+    <a href="gerenciar-produtos.html">🦴 Produtos</a>
+    <a href="gerenciar-galeria.html">📸 Galeria</a>
+    <a href="gerenciar-agendamentos.html">📅 Agendamentos</a>
+    <a href="../index.html">🌐 Ver Site</a>
+    <a href="../../index.html" class="logout">🚪 Sair</a>
+
+</div>
+
+<div class="main">
+
+    <div class="topo">
+        <h1>Bem-vindo, Administrador!</h1>
+        <p>Gerencie seu Pet Shop através deste painel.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🦴 Produtos</h3>
+            <div class="numero">10</div>
+            <a href="gerenciar-produtos.html" class="btn">
+                Gerenciar
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>📸 Galeria</h3>
+            <div class="numero">20</div>
+            <a href="gerenciar-galeria.html" class="btn">
+                Gerenciar
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>📅 Agendamentos</h3>
+            <div class="numero">5</div>
+            <a href="gerenciar-agendamentos.html" class="btn">
+                Visualizar
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Site</h3>
+            <div class="numero">✔</div>
+            <a href="../../index.html" class="btn">Abrir Site</a>
+            
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

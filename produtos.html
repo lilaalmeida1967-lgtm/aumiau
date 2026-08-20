@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produtos - Pet Love</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5faff;
+}
+
+header{
+    background:linear-gradient(135deg,#4FC3F7,#0288D1);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+nav{
+    background:#0277BD;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#FFF8E1;
+}
+
+.titulo{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.titulo h2{
+    color:#0288D1;
+}
+
+.produtos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card h3{
+    color:#0288D1;
+    margin:15px 0;
+}
+
+.preco{
+    color:#0277BD;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.botao{
+    display:inline-block;
+    margin-top:15px;
+    background:#0288D1;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:25px;
+}
+
+.botao:hover{
+    background:#0277BD;
+}
+
+footer{
+    background:#0277BD;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🐾 Pet Love</h1>
+    <p>Produtos para seu Pet</p>
+</header>
+
+<nav>
+    <a href="index.html">Início</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="servicos.html">Serviços</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="galeria.html">Galeria</a>
+    <a href="agendamento.html">Agendamento</a>
+    <a href="contato.html">Contato</a>
+</nav>
+
+<section class="titulo">
+    <h2>Nossos Produtos</h2>
+</section>
+
+<section class="produtos">
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWHDdPer4e2doZk2QLQeiZeQL_fveZDFX3TcA_ixAqqA&s=10" alt="Ração">
+        <h3>🦴 Ração Premium</h3>
+        <p>Alimento completo para cães.</p>
+        <div class="preco">R$ 89,90</div>
+        <a href="#" class="botao">Comprar</a>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUU5cA96zrMUVtOLjUh8WCSYowDvy9lA6lFu8UkS08kw&s=10" alt="Brinquedo">
+        <h3>🎾 Brinquedo</h3>
+        <p>Diversão garantida para seu pet.</p>
+        <div class="preco">R$ 24,90</div>
+        <a href="#" class="botao">Comprar</a>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDl0ZZ4z-NvdoyPvfzEGzZ57liNl_Q60gbKIT3-LpkiQ&s=10" alt="Cama Pet">
+        <h3>🛏️ Cama Pet</h3>
+        <p>Conforto e descanso para seu amigo.</p>
+        <div class="preco">R$ 129,90</div>
+        <a href="#" class="botao">Comprar</a>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkpR3tJq2creB0CHX_oBxR14yBXi04wyXtIRCpHkiHew&s=10" alt="Coleira">
+        <h3>🐕 Coleira</h3>
+        <p>Segurança e estilo para passeios.</p>
+        <div class="preco">R$ 34,90</div>
+        <a href="#" class="botao">Comprar</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Pet Love - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
